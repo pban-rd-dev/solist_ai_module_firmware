@@ -1,0 +1,25 @@
+第三者コンポーネント
+====================
+
+本リポジトリのリリースとして配布する firmware バイナリイメージには、以下の
+第三者コンポーネントに由来するコードが組み込まれています。これらは `LICENSE`
+の対象外であり、各自のライセンス条件に従います。
+
+
+ROHM Co., Ltd.
+--------------
+
+ML63Q2537 の周辺回路ドライバ、デバイスヘッダ、スタートアップコード、および
+リンカスクリプト。
+
+Copyright (C) 2024 ROHM Co., Ltd. All rights reserved.
+
+
+Arm Limited
+-----------
+
+Arm CMSIS 由来のスタートアップコードおよびシステム初期化コード。
+
+Copyright (c) 2009-2020 Arm Limited. All rights reserved.
+Licensed under the Apache License, Version 2.0.
+http://www.apache.org/licenses/LICENSE-2.0
