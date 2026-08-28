@@ -32,7 +32,7 @@ firmware は **バイナリイメージ**で配布する。ソースコードは
 
 ## ライセンス
 
-本リポジトリの内容は Solist AI Dev Kit の購入者による、同キットの Solist-AI モジュール上での使用に限り許可する。詳細は [`LICENSE.ja`](LICENSE.ja)（日本語 / 正本）または [`LICENSE`](LICENSE)（English）を参照。
+本リポジトリの内容は Solist-AI™ × gene｜ノーコード組み込みAI開発キット の購入者による、同キットの Solist-AI モジュール上での使用に限り許可する。詳細は [`LICENSE.ja`](LICENSE.ja)（日本語 / 正本）または [`LICENSE`](LICENSE)（English）を参照。
 
 バイナリイメージに組み込まれている第三者コンポーネントは [`NOTICE`](NOTICE) を参照。
 
